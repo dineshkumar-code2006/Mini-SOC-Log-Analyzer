@@ -1,0 +1,5 @@
+timestamp,source_ip,failed_attempts,severity,detection
+2026-12-25 12:59:03,192.168.1.20,5,HIGH,Repeated Failed Login Attempts
+2026-12-25 12:59:03,192.168.1.30,1,LOW,Repeated Failed Login Attempts
+2026-12-25 12:59:03,192.168.1.40,3,MEDIUM,Repeated Failed Login Attempts
+2026-12-25 12:59:03,192.168.1.50,2,LOW,Repeated Failed Login Attempts
